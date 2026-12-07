@@ -5,10 +5,7 @@ import os
 import tempfile
 from pathlib import Path
 
-JOKE = (
-    "I asked my agent to fix one typo; 47 tool calls later, "
-    "it had refactored the whole repo and renamed the typo."
-)
+JOKE = 'My agent fixed one typo, then opened 47 pull requests to celebrate.'
 
 
 def write_entry() -> Path:
